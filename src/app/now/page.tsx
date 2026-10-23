@@ -41,9 +41,6 @@ export default function NowPage() {
                 <li>
                   <strong>Book Launch Rollout:</strong> Distributing <em>Two Algorithms, One Strategy</em> to international marketing leaders and hosting private briefings.
                 </li>
-                <li>
-                  <strong>Ideovate / simplidistance.com:</strong> Expanding program taxonomy for 2026/2027 distance MBA admissions cycles.
-                </li>
               </ul>
             </div>
             <div className="now-card-footer">
