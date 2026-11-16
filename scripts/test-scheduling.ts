@@ -1,4 +1,4 @@
-import { ARTICLES, isArticlePublished, getPublishedArticles } from '../src/lib/content-data.ts';
+import { ARTICLES, isArticlePublished, getPublishedArticles } from '../src/lib/content-data';
 
 function runSchedulingTests() {
   console.log('--- RUNNING DATE-GATING & SCHEDULING UNIT TESTS ---\n');
