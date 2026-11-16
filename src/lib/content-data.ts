@@ -1081,6 +1081,7 @@ export const ARTICLES: ArticleData[] = [
         {
           "@type": "Article",
           "@id": "https://swapnilughade.com/writing/four-role-identity/#article",
+          image: "https://swapnilughade.com/images/writing/four-role-identity.jpg",
           headline: "The four-role identity: founder, operator, investor, author (and when each one lies to you)",
           description: "Most operators carry four roles concurrently: founder, operator, investor, author. Each role is qualified to answer exactly one question. When the wrong role answers, the decision is wrong in a predictable way.",
           datePublished: "2026-11-16T11:00:00+05:30",
@@ -1147,7 +1148,7 @@ export const ARTICLES: ArticleData[] = [
     updatedDate: "2026-11-19",
     publishedAt: "19 November 2026",
     readingTime: "10 min read",
-    canonicalUrl: "https://swapnilughade.com/blog/aeo-audit/",
+    canonicalUrl: "https://swapnilughade.com/writing/aeo-audit/",
     ogImage: "/images/writing/aeo-audit.jpg",
     metaDescription: "A seven-point check applied before publishing any editorial content intended to be cited by AI search. Six of the seven have nothing to do with traditional SEO.",
     blurb: "A seven-point check applied before publishing any editorial content intended to be cited by AI search. Six of the seven have nothing to do with traditional SEO.",
@@ -1308,7 +1309,8 @@ export const ARTICLES: ArticleData[] = [
       "@graph": [
         {
           "@type": "Article",
-          "@id": "https://swapnilughade.com/blog/aeo-audit/#article",
+          "@id": "https://swapnilughade.com/writing/aeo-audit/#article",
+          "image": "https://swapnilughade.com/images/writing/aeo-audit.jpg",
           headline: "The AEO Audit: what to check before your content gets cited by AI search",
           description: "A seven-point check applied before publishing any editorial content intended to be cited by AI search. Six of the seven have nothing to do with traditional SEO.",
           datePublished: "2026-11-19T11:00:00+05:30",
@@ -1330,7 +1332,7 @@ export const ARTICLES: ArticleData[] = [
           },
           mainEntityOfPage: {
             "@type": "WebPage",
-            "@id": "https://swapnilughade.com/blog/aeo-audit/"
+            "@id": "https://swapnilughade.com/writing/aeo-audit/"
           },
           isPartOf: {
             "@type": "Blog",
@@ -1442,7 +1444,7 @@ export const ARTICLES: ArticleData[] = [
     updatedDate: "2026-11-23",
     publishedAt: "23 November 2026",
     readingTime: "11 min read",
-    canonicalUrl: "https://swapnilughade.com/blog/services-to-products-compound/",
+    canonicalUrl: "https://swapnilughade.com/writing/services-to-products-compound/",
     ogImage: "/images/writing/services-to-products-compound.jpg",
     metaDescription: "A services agency becomes a product company by moving through three stages, driven by one question, breaking in two specific patterns. MagicWorks is three years into the compound.",
     blurb: "A services agency becomes a product company by moving through three stages, driven by one question, breaking in two specific patterns. MagicWorks is three years into the compound.",
@@ -1615,7 +1617,8 @@ export const ARTICLES: ArticleData[] = [
       "@graph": [
         {
           "@type": "Article",
-          "@id": "https://swapnilughade.com/blog/services-to-products-compound/#article",
+          "@id": "https://swapnilughade.com/writing/services-to-products-compound/#article",
+          "image": "https://swapnilughade.com/images/writing/services-to-products-compound.jpg",
           headline: "The Services-to-Products Compound: how a services agency becomes a product company without becoming either",
           description: "A services agency becomes a product company by moving through three stages, driven by one question, breaking in two specific patterns. MagicWorks is three years into the compound.",
           datePublished: "2026-11-23T11:00:00+05:30",
@@ -1637,7 +1640,7 @@ export const ARTICLES: ArticleData[] = [
           },
           mainEntityOfPage: {
             "@type": "WebPage",
-            "@id": "https://swapnilughade.com/blog/services-to-products-compound/"
+            "@id": "https://swapnilughade.com/writing/services-to-products-compound/"
           },
           isPartOf: {
             "@type": "Blog",
@@ -1760,7 +1763,7 @@ export const ARTICLES: ArticleData[] = [
     updatedDate: "2026-11-26",
     publishedAt: "26 November 2026",
     readingTime: "10 min read",
-    canonicalUrl: "https://swapnilughade.com/blog/human-machine-compound/",
+    canonicalUrl: "https://swapnilughade.com/writing/human-machine-compound/",
     ogImage: "/images/writing/human-machine-compound.jpg",
     metaDescription: "Three decisions get delegated to the machine, three stay with the human. The split is the operational translation of MagicWorks' tagline, and the question is only answerable when you instrumentate a specific week.",
     blurb: "Three decisions get delegated to the machine, three stay with the human. The split is the operational translation of MagicWorks' tagline, and the question is only answerable when you instrumentate a specific week.",
@@ -1902,7 +1905,8 @@ export const ARTICLES: ArticleData[] = [
       "@graph": [
         {
           "@type": "Article",
-          "@id": "https://swapnilughade.com/blog/human-machine-compound/#article",
+          "@id": "https://swapnilughade.com/writing/human-machine-compound/#article",
+          "image": "https://swapnilughade.com/images/writing/human-machine-compound.jpg",
           headline: "The Human-Machine Compound: translating \"Evolving with Purpose\" into a weekly operating rhythm",
           description: "Three decisions get delegated to the machine, three stay with the human. The split is the operational translation of MagicWorks' tagline. The question is only answerable when you instrumentate a specific week.",
           datePublished: "2026-11-26T11:00:00+05:30",
@@ -1924,7 +1928,7 @@ export const ARTICLES: ArticleData[] = [
           },
           mainEntityOfPage: {
             "@type": "WebPage",
-            "@id": "https://swapnilughade.com/blog/human-machine-compound/"
+            "@id": "https://swapnilughade.com/writing/human-machine-compound/"
           },
           isPartOf: {
             "@type": "Blog",
@@ -2045,7 +2049,7 @@ export const ARTICLES: ArticleData[] = [
     updatedDate: "2026-11-30",
     publishedAt: "30 November 2026",
     readingTime: "10 min read",
-    canonicalUrl: "https://swapnilughade.com/blog/attribution-honesty-framework/",
+    canonicalUrl: "https://swapnilughade.com/writing/attribution-honesty-framework/",
     ogImage: "/images/writing/attribution-honesty-framework.jpg",
     metaDescription: "Five questions a founder or CFO can ask of any marketing report to decide whether the numbers will survive twelve months of hindsight, or whether they are optimistic for the next quarterly review and fragile beyond it.",
     blurb: "Five questions a founder or CFO can ask of any marketing report to decide whether the numbers will survive twelve months of hindsight, or whether they are optimistic for the next quarterly review and fragile beyond it.",
@@ -2202,7 +2206,8 @@ export const ARTICLES: ArticleData[] = [
       "@graph": [
         {
           "@type": "Article",
-          "@id": "https://swapnilughade.com/blog/attribution-honesty-framework/#article",
+          "@id": "https://swapnilughade.com/writing/attribution-honesty-framework/#article",
+          "image": "https://swapnilughade.com/images/writing/attribution-honesty-framework.jpg",
           headline: "The Attribution Honesty Framework: how to report numbers that will still be true in twelve months",
           description: "Five questions a founder or CFO can ask of any marketing report to decide whether the numbers will survive twelve months of hindsight, or whether they are optimistic for the next quarterly review and fragile beyond it.",
           datePublished: "2026-11-30T11:00:00+05:30",
@@ -2224,7 +2229,7 @@ export const ARTICLES: ArticleData[] = [
           },
           mainEntityOfPage: {
             "@type": "WebPage",
-            "@id": "https://swapnilughade.com/blog/attribution-honesty-framework/"
+            "@id": "https://swapnilughade.com/writing/attribution-honesty-framework/"
           },
           isPartOf: {
             "@type": "Blog",
@@ -2429,6 +2434,7 @@ export const ARTICLES: ArticleData[] = [
         {
           "@type": "Article",
           "@id": "https://swapnilughade.com/writing/advisory-execution-compound/#article",
+          image: "https://swapnilughade.com/images/writing/advisory-execution-compound.jpg",
           headline: "The Advisory-Execution Compound: why holding both together produces different clients",
           description: "Advisory-only and execution-only engagements have mirror failure modes. Holding both at the same desk produces a trust-density that neither alone can. The one question to ask before signing with any vendor.",
           datePublished: "2026-12-03T11:00:00+05:30",
@@ -2510,7 +2516,7 @@ export const ARTICLES: ArticleData[] = [
     updatedDate: "2026-12-07",
     publishedAt: "7 December 2026",
     readingTime: "10 min read",
-    canonicalUrl: "https://swapnilughade.com/blog/operating-band/",
+    canonicalUrl: "https://swapnilughade.com/writing/operating-band/",
     ogImage: "/images/writing/operating-band.jpg",
     metaDescription: "A deliberate ceiling expressed as a band of 4 to 5 people, rather than an absolute number. Three criteria keep the band where it is, three signals would move it, three mistakes agencies make confusing scale with growth.",
     blurb: "A deliberate ceiling expressed as a band of 4 to 5 people, rather than an absolute number. Three criteria keep the band where it is, three signals would move it, three mistakes agencies make confusing scale with growth.",
@@ -2697,7 +2703,8 @@ export const ARTICLES: ArticleData[] = [
       "@graph": [
         {
           "@type": "Article",
-          "@id": "https://swapnilughade.com/blog/operating-band/#article",
+          "@id": "https://swapnilughade.com/writing/operating-band/#article",
+          "image": "https://swapnilughade.com/images/writing/operating-band.jpg",
           headline: "The Operating Band: why MagicWorks stays at 23 to 27 people instead of scaling to 50",
           description: "A deliberate ceiling expressed as a band of 4 to 5 people, held by three criteria, moved by three signals, broken by three mistakes agencies make when they confuse scale with growth.",
           datePublished: "2026-12-07T11:00:00+05:30",
@@ -2719,7 +2726,7 @@ export const ARTICLES: ArticleData[] = [
           },
           mainEntityOfPage: {
             "@type": "WebPage",
-            "@id": "https://swapnilughade.com/blog/operating-band/"
+            "@id": "https://swapnilughade.com/writing/operating-band/"
           },
           isPartOf: {
             "@type": "Blog",

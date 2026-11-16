@@ -27,19 +27,23 @@ export async function generateMetadata({ params }: Props) {
     return { title: 'Article Not Found · Swapnil Ughade' };
   }
 
-  const ogImageUrl = article.ogImage || '/og-image.png';
+  const ogImageUrl = article.ogImage
+    ? (article.ogImage.startsWith('http') ? article.ogImage : `https://swapnilughade.com${article.ogImage.startsWith('/') ? '' : '/'}${article.ogImage}`)
+    : 'https://swapnilughade.com/og-image.png';
+
+  const canonicalUrl = article.canonicalUrl || `https://swapnilughade.com/writing/${article.slug}`;
 
   return {
     title: `${article.title} · Swapnil Ughade`,
     description: article.metaDescription || article.lead.slice(0, 155),
     alternates: {
-      canonical: article.canonicalUrl || `https://swapnilughade.com/writing/${article.slug}`,
+      canonical: canonicalUrl,
     },
     openGraph: {
       title: `${article.title} · Swapnil Ughade`,
       description: article.metaDescription || article.lead.slice(0, 155),
       type: 'article',
-      url: `https://swapnilughade.com/writing/${article.slug}`,
+      url: canonicalUrl,
       publishedTime: (article.jsonLd as any)?.['@graph']?.[0]?.datePublished || (article.publishDate ? `${article.publishDate}T11:00:00+05:30` : article.publishedAt),
       authors: ['Swapnil Ughade'],
       images: [
