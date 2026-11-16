@@ -31,6 +31,18 @@ const nextConfig: NextConfig = {
       'tailwind-merge',
     ],
   },
+  async rewrites() {
+    return [
+      {
+        source: '/blog/:slug',
+        destination: '/writing/:slug',
+      },
+      {
+        source: '/blog',
+        destination: '/writing',
+      },
+    ];
+  },
   async headers() {
     return [
       {

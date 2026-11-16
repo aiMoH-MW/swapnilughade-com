@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Props) {
       description: article.metaDescription || article.lead.slice(0, 155),
       type: 'article',
       url: `https://swapnilughade.com/writing/${article.slug}`,
-      publishedTime: article.publishDate ? `${article.publishDate}T09:00:00+05:30` : article.publishedAt,
+      publishedTime: (article.jsonLd as any)?.['@graph']?.[0]?.datePublished || (article.publishDate ? `${article.publishDate}T11:00:00+05:30` : article.publishedAt),
       authors: ['Swapnil Ughade'],
       images: [
         {

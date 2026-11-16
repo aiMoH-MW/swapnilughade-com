@@ -32,6 +32,10 @@ const PILLAR_MAP: Record<string, { label: string; desc: string }> = {
     label: 'Advisory',
     desc: 'Founder-led advisory engagements, category selection, and executive consultation.',
   },
+  'two-into-one': {
+    label: 'Two into One',
+    desc: 'Synthesizing human strategy and machine execution, traditional and AI-powered search, services and products.',
+  },
 };
 
 export async function generateStaticParams() {
