@@ -2188,7 +2188,7 @@ export const ARTICLES: ArticleData[] = [
         id: "sec-13",
         heading: "Related insights",
         paragraphs: [
-          "- [The three questions before every ad account audit](https://swapnilughade.com/writing/three-questions-before-every-ad-account-audit/)\n\n- [The AEO Audit: what to check before your content gets cited by AI search](https://swapnilughade.com/blog/aeo-audit/)\n\n- [The festive-quarter ad account: six adjustments before Diwali](https://swapnilughade.com/writing/festive-quarter-six-adjustments/)"
+          "- [The three questions before every ad account audit](https://swapnilughade.com/writing/three-questions-before-every-ad-account-audit/)\n\n- [The AEO Audit: what to check before your content gets cited by AI search](https://swapnilughade.com/blog/aeo-audit/)\n\n- [The festive-quarter ad account: six adjustments before Diwali](https://swapnilughade.com/writing/festive-quarter-ad-account-six-adjustments-before-diwali)"
         ]
       }
     ],
