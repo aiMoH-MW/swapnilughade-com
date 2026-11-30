@@ -2,6 +2,13 @@ import nodemailer from 'nodemailer';
 import { Resend } from 'resend';
 import { SESClient, SendEmailCommand } from '@aws-sdk/client-ses';
 
+export interface EmailAttachment {
+  filename: string;
+  content?: Buffer;
+  path?: string;
+  contentType?: string;
+}
+
 export interface EmailPayload {
   to: string;
   subject: string;
@@ -9,13 +16,14 @@ export interface EmailPayload {
   text?: string;
   from?: string;
   replyTo?: string;
+  attachments?: EmailAttachment[];
 }
 
 export function getAdminNotificationEmail(): string {
   return process.env.ADMIN_NOTIFICATION_EMAIL || 'swapnil@swapnilughade.com';
 }
 
-export async function sendEmail({ to, subject, html, text, from, replyTo }: EmailPayload) {
+export async function sendEmail({ to, subject, html, text, from, replyTo, attachments }: EmailPayload) {
   const provider = process.env.EMAIL_PROVIDER || 'smtp';
   const defaultFrom =
     from ||
@@ -33,6 +41,10 @@ export async function sendEmail({ to, subject, html, text, from, replyTo }: Emai
       html,
       text: text || html.replace(/<[^>]+>/g, ''),
       replyTo: replyTo,
+      attachments: attachments?.map((att) => ({
+        filename: att.filename,
+        content: att.content,
+      })),
     });
     return { success: true, provider: 'resend', id: result.data?.id };
   }
@@ -91,6 +103,7 @@ export async function sendEmail({ to, subject, html, text, from, replyTo }: Emai
       subject,
       html,
       text: text || html.replace(/<[^>]+>/g, ''),
+      attachments,
     });
 
     return { success: true, provider: 'smtp', messageId: info.messageId };

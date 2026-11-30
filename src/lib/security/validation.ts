@@ -295,3 +295,12 @@ export const speakingSchema = z.object({
   token: z.string().optional(), // Turnstile CAPTCHA token
   _rendered_at: z.union([z.string(), z.number()]).optional(),
 });
+
+export const playbookSubscribeSchema = z.object({
+  name: z.string().min(2, 'Name must be at least 2 characters').max(100, 'Name cannot exceed 100 characters'),
+  email: z.string().email('Invalid email address').max(150, 'Email is too long'),
+  company: z.string().max(150, 'Company name is too long').optional().default(''),
+  website_url_hp: z.string().max(200).optional(), // Honeypot
+  token: z.string().optional(), // Turnstile CAPTCHA token
+  _rendered_at: z.union([z.string(), z.number()]).optional(),
+});

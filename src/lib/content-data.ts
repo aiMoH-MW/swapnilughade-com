@@ -32,6 +32,7 @@ export interface ArticleData {
   content: string[];
   marginalia?: { label: string; text: string };
   dataCallout?: { metric: string; description: string };
+  cta?: { label: string; href: string };
   jsonLd?: Record<string, any>;
 }
 
@@ -2817,12 +2818,732 @@ export const ARTICLES: ArticleData[] = [
         }
       ]
     }
+  },
+  {
+    slug: "the-founder-author-playbook",
+    title: "The Founder-Author Playbook: what it is, who it is for, and why it exists",
+    titleEm: "for",
+    category: "Operator's Diary",
+    pillar: "Operator's Diary",
+    publishDate: "2026-12-10",
+    publishTime: "08:30 IST",
+    updatedDate: "2026-12-10",
+    publishedAt: "10 December 2026",
+    readingTime: "3 min read",
+    canonicalUrl: "https://swapnilughade.com/writing/the-founder-author-playbook/",
+    ogImage: "/og-image.png",
+    metaDescription: "The Founder-Author Playbook is live. A 90-day rollout from manuscript to credible author positioning, written for operators who have a book in them, not for professional writers.",
+    blurb: "The Founder-Author Playbook is live. A 90-day rollout from manuscript to credible author positioning, written for operators who have a book in them, not for professional writers.",
+    lead: "The book takes about a year. The playbook is for the ninety days after you have a manuscript.",
+    keyTakeaways: [
+      "The Founder-Author Playbook is a 90-day rollout from manuscript to credible author positioning. Written for operators who have a book in them, not for professional writers. Thirteen weeks, five templates, three decisions per week, one promise: by Day 90, the book is live and the author identity is instrumented. Download the playbook at the link below."
+    ],
+    introParagraphs: [
+      "The book takes about a year. The playbook is for the ninety days after you have a manuscript.",
+      "I published two books in 2026. *Two Algorithms, One Strategy* in April. *The AI-Powered Google Ads System*, co-authored with Mohan Chute, in September. Between the two publications, I ran a specific ninety-day sequence twice. Once by instinct, once with the lessons from the first time applied deliberately. The second sequence was materially better than the first. The gap between the two is what the Founder-Author Playbook captures.",
+      "Most writing advice for operators treats the book as the output. The book is not the output. The book is the input to a positioning sequence that lasts about three months and produces the author identity that the book was supposed to produce in the first place. Skip the sequence and the book sits on Amazon doing almost nothing for the operator who wrote it."
+    ],
+    sections: [
+      {
+        id: "sec-1",
+        heading: "Who it is for, and how it works",
+        paragraphs: [
+          "**Who the playbook is for.** Operators who have a book in them that is already partly written or already drafted. Founders considering their first book who want to understand what the next twelve months will actually require. Second-time authors who got the publication right but under-weighted the ninety days after launch. People who want the credibility ladder, not the royalty cheque.",
+          "**Who the playbook is not for.** Professional writers for whom the book is the career, not the artifact. Memoirists and literary writers whose publication logic is different in ways the playbook does not address. People who want the book but not the public positioning that follows it; the playbook is honest about requiring both.",
+          "The playbook is organised as three parts across thirteen weeks. Weeks 1 to 4 cover the manuscript-to-publishable work: the thesis test, chapter architecture, writing sprint discipline, pre-publishing decisions. Weeks 5 to 8 cover the publishing and launch sequence: the publishing route decision, book metadata, launch week choreography, the first ten days. Weeks 9 to 13 cover the positioning and compounding work: author entity resolution, speaking pipeline, LinkedIn seeding strategy, podcast pitch system, and the Day 90 quarterly review.",
+          "Five templates run through the appendices: the chapter architecture template, the launch week sequence, the LinkedIn seeding scripts, the podcast pitch template, and the speaker one-sheet. Each one is the version I use now, after two books, written in a form another operator can lift and adapt.",
+          "One decision rule runs through the whole playbook. At each major choice point, the playbook names the harder path and the easier path, with the trade-offs each one carries in operational terms rather than in writerly ones. The operator reads the trade-offs, picks the path, and moves on. The playbook does not argue for the harder path by default; it argues that the choice should be deliberate rather than reflexive.",
+          "The playbook is free. Email capture on the [landing page](/playbooks/founder-author), PDF delivered immediately with a short signed note. No drip sequence, no follow-up upsell. If the playbook is useful, you will come back for the next one on your own. If it is not, nothing I write in a nurture email is going to change that.",
+          "This is the first playbook on swapnilughade.com. The second will land in Q1 2027. The format is designed to be repeatable: every quarter, one playbook, each one pulling a specific operational discipline out of what the agency is already doing and compressing it into something another operator can run.",
+          "The Founder-Author Playbook is the one I wish I had been handed before April."
+        ]
+      }
+    ],
+    cta: {
+      label: "Download The Founder-Author Playbook →",
+      href: "/playbooks/founder-author"
+    },
+    closingParagraphs: [
+      "**Sources and references.**\n\n- *Two Algorithms, One Strategy* (Swapnil Ughade, April 2026).\n- *The AI-Powered Google Ads System* (Swapnil Ughade and Mohan Chute, September 2026).\n- Related essay: [The Four-Role Identity](https://swapnilughade.com/writing/four-role-identity/) (November 2026). The role the playbook addresses.\n- Related essay: [Eight months with *Two Algorithms, One Strategy*](https://swapnilughade.com/writing/two-algorithms-eight-month-review/) (December 2026). The honest self-review the playbook asks every author to run on Day 90.",
+      "**About the author.** Swapnil Ughade is the Founder and Managing Director of [MagicWorks IT Solutions Pvt. Ltd.](https://magicworksitsolutions.com), an AI-first digital marketing agency in Pune, India. He is the author of *Two Algorithms, One Strategy* (April 2026) and, with Mohan Chute, *The AI-Powered Google Ads System* (September 2026). He writes weekly on [swapnilughade.com](https://swapnilughade.com)."
+    ],
+    footerNote: "The Founder-Author Playbook is a 90-day rollout from manuscript to credible author positioning. Written for operators who have a book in them, not for professional writers.",
+    content: [
+      "The Founder-Author Playbook is live. A 90-day rollout from manuscript to credible author positioning, written for operators who have a book in them, not for professional writers.",
+      "Thirteen weeks, five templates, three decisions per week, one promise: by Day 90, the book is live and the author identity is instrumented."
+    ],
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://swapnilughade.com/writing/the-founder-author-playbook/#article",
+          image: "https://swapnilughade.com/og-image.png",
+          headline: "The Founder-Author Playbook: what it is, who it is for, and why it exists",
+          description: "The Founder-Author Playbook is live. A 90-day rollout from manuscript to credible author positioning, written for operators who have a book in them, not for professional writers.",
+          datePublished: "2026-12-10T08:30:00+05:30",
+          dateModified: "2026-12-10T08:30:00+05:30",
+          inLanguage: "en-IN",
+          wordCount: 742,
+          articleSection: "Operator's Diary",
+          keywords: "founder author playbook India, how operators publish books, operator book publishing playbook, 90 day author positioning",
+          author: {
+            "@id": "https://swapnilughade.com/#person"
+          },
+          publisher: {
+            "@id": "https://swapnilughade.com/#organization"
+          },
+          mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": "https://swapnilughade.com/writing/the-founder-author-playbook/"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://swapnilughade.com/#person",
+          name: "Swapnil Ughade",
+          jobTitle: "Founder and Managing Director",
+          worksFor: {
+            "@type": "Organization",
+            "@id": "https://magicworksitsolutions.com/#organization",
+            name: "MagicWorks IT Solutions Pvt. Ltd.",
+            url: "https://magicworksitsolutions.com"
+          },
+          url: "https://swapnilughade.com",
+          sameAs: [
+            "https://www.linkedin.com/in/swapnilughade",
+            "https://www.amazon.in/stores/Swapnil-Ughade/author"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://swapnilughade.com/#organization",
+          name: "Swapnil Ughade",
+          url: "https://swapnilughade.com",
+          founder: {
+            "@id": "https://swapnilughade.com/#person"
+          }
+        }
+      ]
+    }
+  },
+  {
+    slug: "two-algorithms-eight-month-review",
+    title: "Eight months with Two Algorithms, One Strategy: what the book got right, what it underweighted, what the market moved underneath",
+    titleEm: "Two Algorithms, One Strategy",
+    category: "Two into One",
+    pillar: "Two into One",
+    publishDate: "2026-12-14",
+    publishTime: "08:30 IST",
+    updatedDate: "2026-12-14",
+    publishedAt: "14 December 2026",
+    readingTime: "6 min read",
+    canonicalUrl: "https://swapnilughade.com/writing/two-algorithms-eight-month-review/",
+    ogImage: "/og-image.png",
+    metaDescription: "Eight months after publishing Two Algorithms, One Strategy, the author reviews what the book got right, what it underweighted, and what the market moved under. The rule for the next book.",
+    blurb: "Eight months after publishing Two Algorithms, One Strategy, the author reviews what the book got right, what it underweighted, and what the market moved under. The rule for the next book.",
+    lead: "Writing a book is one thing. Reading it back eight months later, after you have run its frameworks through actual client accounts, is a different thing entirely. The first is a performance. The second is an audit.",
+    keyTakeaways: [
+      "Writing a book is a performance. Reading it back eight months later, after running its frameworks through actual client accounts, is an audit. This essay is the author updating the book he wrote. Three things the book got right (the two-algorithms framing, structured data as a dual signal, entity density over keyword density). Three things it underweighted (author entity resolution as a distinct signal, the dark funnel, novel named framework as a citation trigger). Three market shifts (Perplexity faster, Google AI Overviews faster, enterprise B2B slower). The rule for the next book is at the end."
+    ],
+    introParagraphs: [
+      "Writing a book is one thing. Reading it back eight months later, after you have run its frameworks through actual client accounts, is a different thing entirely. The first is a performance. The second is an audit.",
+      "*Two Algorithms, One Strategy* published in April 2026. In the eight months since, I have deployed its central framework on client accounts across Pillar 01 at [MagicWorks IT Solutions Pvt. Ltd.](https://magicworksitsolutions.com), watched the AI search landscape move faster in some directions and slower in others than I predicted, and written two blog pieces ([The AEO Audit](https://swapnilughade.com/blog/aeo-audit/) and [The Attribution Honesty Framework](https://swapnilughade.com/blog/attribution-honesty-framework/)) that are, among other things, corrections to the book's underweightings.",
+      "This essay is the author updating the book he wrote eight months ago. Three sections: what the book got right, what it underweighted, what the market moved under. Closing with the rule I will use for the next book.",
+      "This is the kind of piece I would rather an author write than skip. The published work is a snapshot; the practitioner carrying it forward is the author in continuous form. Making the gap between the two honest is more useful to the reader than defending the snapshot."
+    ],
+    sections: [
+      {
+        id: "sec-1",
+        heading: "What the book got right",
+        paragraphs: [
+          "Three things the book got right, in the order I am most confident of them.",
+          "**The two-algorithms framing holds.** The core thesis, that SEO and AI-powered search are not two separate markets to serve but one integrated discipline, has survived eight months of client work and gained specificity. The language of \"two algorithms, one strategy\" is now the frame I use in every pre-engagement conversation. Clients who heard it in April still bring it up in December. The thesis was correct at a level deep enough that the specific tactics inside the book can change without the thesis breaking.",
+          "**Structured data as a dual signal.** The book's argument that JSON-LD schema serves both traditional SEO and AI search engines was one of its sharpest calls. Eight months later, that overlap is the most stable piece of the two-algorithms bridge. The AEO Audit I published in November names structured markup as point 6 of seven, the only point of the seven that also lives on an SEO checklist.",
+          "**Entity density over keyword density.** The book's argument that AI engines reason over entities rather than keywords, and that content optimising for entity density outperforms content optimising for keyword density, has held. It has also become harder to execute as everyone discovers the same thing. The advantage I named in April is now the price of entry."
+        ]
+      },
+      {
+        id: "sec-2",
+        heading: "What the book underweighted",
+        paragraphs: [
+          "Three gaps I have had to close with later writing.",
+          "**Author entity resolution as a distinct signal.** The book treated author identity as part of general E-E-A-T (experience, expertise, authority, trust). Eight months of citation monitoring has shown that AI engines treat author entity resolution as its own signal, separate from on-page E-E-A-T. [The AEO Audit](https://swapnilughade.com/blog/aeo-audit/) names it as point 5, a standalone question, for exactly this reason. The book should have treated author entity resolution as its own section. Point 5 of the AEO Audit is a retrofit.",
+          "**The dark funnel in attribution.** The book's measurement sections covered attribution from the SEO and AI search perspective but underweighted the amount of marketing demand that lives outside trackable channels: podcasts, PR mentions, LinkedIn thought leadership, conference conversations, and word-of-mouth. In B2B specifically, the dark funnel is often larger than the tracked funnel, and a search-first book did not reckon with that proportion. [The Attribution Honesty Framework](https://swapnilughade.com/blog/attribution-honesty-framework/) from November names it as question 4 of five. That piece exists in part because the book did not.",
+          "**Novel named framework as a citation trigger.** The book treated original frameworks as content types that performed well in SEO. It did not name them as a specific citation trigger for AI engines, the trigger that the AEO Audit question 3 identifies. The eight-month data has been consistent: pieces that introduce a named framework the training data does not already have get cited at materially higher rates than pieces that explain concepts already in general currency. The book treats original research as SEO content. It should have treated it as AEO content as well."
+        ]
+      },
+      {
+        id: "sec-3",
+        heading: "What the market moved under",
+        paragraphs: [
+          "Three market shifts faster or slower than the book predicted.",
+          "**Perplexity's share moved faster.** The book treated Perplexity as one AI engine among several, roughly equal in weight to ChatGPT, Gemini, and Google AI Overviews for citation monitoring purposes. Through 2026, Perplexity's share of serious research queries grew faster than the others for the Indian B2B audience the book was written for. Pieces that rank on Perplexity now matter more per unit of citation than the book implied. Even the AEO Audit's framing, which treats all four engines as roughly equal, is probably already stale on this question.",
+          "**Google AI Overviews rolled out faster for Indian English queries.** The book was written when AI Overviews were primarily a US-English phenomenon with uncertain India timing. In practice, India coverage expanded through 2026 at a pace that moved AI Overviews from a future consideration into a present one, six to twelve months earlier than my prediction window. Clients who read the book in April and planned for AEO changes in 2027 have had to accelerate into Q4 2026.",
+          "**Enterprise B2B adoption of AI search moved slower than I expected.** The book predicted that enterprise B2B buyers would adopt AI-powered search for vendor research by late 2026. In practice, procurement and compliance considerations have slowed enterprise adoption; most enterprise buyer research in Q4 2026 still happens through Google rather than ChatGPT or Perplexity. SME buyer research shifted faster than the book predicted; enterprise buyer research shifted slower. The book did not distinguish the two audiences, which was a mistake."
+        ]
+      },
+      {
+        id: "sec-4",
+        heading: "The rule for the next book",
+        paragraphs: [
+          "Two months after publishing *Two Algorithms, One Strategy*, I published *The AI-Powered Google Ads System* with Mohan Chute. That book is now three months in the world. I will review that one in April or May 2027 by the same discipline. Having done this exercise once, two things change for the next review.",
+          "First, the eight-month gap is about right. Enough time has passed for the market to move; not so much that the book's language feels foreign. March to May 2027 is the right review window for the September book.",
+          "Second, every book from here on should be written with its own review built in. The next book, if there is one, will carry a chapter on \"what this is likely to get wrong,\" published alongside the rest. Pre-committing to the failure mode is cheaper than defending the failure mode after the fact.",
+          "The book is what I knew in April. The December self is a different author. The gap between the two is not embarrassing. It is evidence that the operator kept operating after the writer stopped writing."
+        ]
+      }
+    ],
+    closingParagraphs: [
+      "**Sources and references.**\n\n- *Two Algorithms, One Strategy* (Swapnil Ughade, April 2026). The book under review in this essay.\n- *The AI-Powered Google Ads System* (Swapnil Ughade and Mohan Chute, September 2026). The second book, referenced for the next review cycle in April or May 2027.\n- Related blog: [The AEO Audit](https://swapnilughade.com/blog/aeo-audit/) (November 2026). The seven-question pre-publish check that retrofits three of the book's underweightings.\n- Related blog: [The Attribution Honesty Framework](https://swapnilughade.com/blog/attribution-honesty-framework/) (November 2026). The five-question measurement check that names the dark funnel the book underweighted.\n- MagicWorks IT Solutions Pvt. Ltd. Pillar 01 (Digital Marketing) is the practice area where the book's frameworks have been deployed on client accounts across the eight-month review window.",
+      "**About the author.** Swapnil Ughade is the Founder and Managing Director of [MagicWorks IT Solutions Pvt. Ltd.](https://magicworksitsolutions.com), an AI-first digital marketing agency in Pune, India. He is the author of *Two Algorithms, One Strategy* (April 2026) and, with Mohan Chute, *The AI-Powered Google Ads System* (September 2026). He writes weekly on [swapnilughade.com](https://swapnilughade.com)."
+    ],
+    footerNote: "The book is what I knew in April. The December self is a different author. The gap between the two is evidence that the operator kept operating after the writer stopped writing.",
+    content: [
+      "Eight months after publishing Two Algorithms, One Strategy, the author reviews what the book got right, what it underweighted, and what the market moved under. The rule for the next book.",
+      "Three things the book got right, three things it underweighted, three market shifts, and the discipline for reviewing published frameworks."
+    ],
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://swapnilughade.com/writing/two-algorithms-eight-month-review/#article",
+          image: "https://swapnilughade.com/og-image.png",
+          headline: "Eight months with Two Algorithms, One Strategy: what the book got right, what it underweighted, what the market moved underneath",
+          description: "Eight months after publishing Two Algorithms, One Strategy, the author reviews what the book got right, what it underweighted, and what the market moved under. The rule for the next book.",
+          datePublished: "2026-12-14T08:30:00+05:30",
+          dateModified: "2026-12-14T08:30:00+05:30",
+          inLanguage: "en-IN",
+          wordCount: 1468,
+          articleSection: "Two into One",
+          keywords: "Two Algorithms One Strategy book review, author self-review marketing book India, AI-powered search framework update, SEO AEO book 2026 India",
+          about: {
+            "@type": "Book",
+            name: "Two Algorithms, One Strategy",
+            author: "Swapnil Ughade",
+            datePublished: "2026-04"
+          },
+          author: {
+            "@id": "https://swapnilughade.com/#person"
+          },
+          publisher: {
+            "@id": "https://swapnilughade.com/#organization"
+          },
+          mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": "https://swapnilughade.com/writing/two-algorithms-eight-month-review/"
+          },
+          isPartOf: {
+            "@type": "Blog",
+            "@id": "https://swapnilughade.com/writing/#blog"
+          },
+          citation: [
+            {
+              "@type": "Book",
+              name: "Two Algorithms, One Strategy",
+              author: "Swapnil Ughade",
+              datePublished: "2026-04"
+            },
+            {
+              "@type": "Book",
+              name: "The AI-Powered Google Ads System",
+              author: ["Swapnil Ughade", "Mohan Chute"],
+              datePublished: "2026-09"
+            }
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://swapnilughade.com/#person",
+          name: "Swapnil Ughade",
+          givenName: "Swapnil",
+          familyName: "Ughade",
+          jobTitle: "Founder and Managing Director",
+          worksFor: {
+            "@type": "Organization",
+            "@id": "https://magicworksitsolutions.com/#organization",
+            name: "MagicWorks IT Solutions Pvt. Ltd.",
+            url: "https://magicworksitsolutions.com"
+          },
+          url: "https://swapnilughade.com",
+          sameAs: [
+            "https://www.linkedin.com/in/swapnilughade",
+            "https://www.amazon.in/stores/Swapnil-Ughade/author"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://swapnilughade.com/#organization",
+          name: "Swapnil Ughade",
+          url: "https://swapnilughade.com",
+          founder: {
+            "@id": "https://swapnilughade.com/#person"
+          }
+        }
+      ]
+    }
+  },
+  {
+    slug: "quarterly-review-framework",
+    title: "The Quarterly Review Framework: five questions to ask every quarter instead of the ones everyone asks",
+    titleEm: "Quarterly Review",
+    category: "Consultancy",
+    pillar: "Consultancy",
+    publishDate: "2026-12-17",
+    publishTime: "08:30 IST",
+    updatedDate: "2026-12-17",
+    publishedAt: "17 December 2026",
+    readingTime: "10 min read",
+    canonicalUrl: "https://swapnilughade.com/writing/quarterly-review-framework/",
+    ogImage: "/og-image.png",
+    metaDescription: "Most quarterly business reviews answer four questions nobody really asked and skip the one question the quarter actually turned on. Five questions I run every quarter, each paired with the specific decision it is designed to produce.",
+    blurb: "Most quarterly business reviews answer four questions nobody really asked and skip the one question the quarter actually turned on. Five questions I run every quarter, each paired with the specific decision it is designed to produce.",
+    lead: "Most quarterly business reviews answer four questions nobody really asked and skip the one question the quarter actually turned on.",
+    keyTakeaways: [
+      "Most quarterly business reviews answer four questions (did we hit targets, how is revenue, what is the pipeline, where do we need headcount) and skip the one question the quarter actually turned on. **The Quarterly Review Framework** is five questions, each paired with the specific decision it is designed to produce and the common failure mode when it is skipped. Thirty minutes of preparation per question, ninety minutes for the whole review."
+    ],
+    introParagraphs: [
+      "Most quarterly business reviews answer four questions nobody really asked and skip the one question the quarter actually turned on.",
+      "The four questions are familiar to anyone who has sat through a QBR: did we hit our targets, what was revenue growth versus last quarter, what does the pipeline look like for next quarter, where do we need to add headcount. All four are legitimate operational questions. All four also produce the same kind of decision quarter after quarter: adjust targets, reallocate marketing budget, hire or freeze hiring. None of them force a reread of what the quarter actually meant.",
+      "The five questions in this piece are the ones I run every quarter at [MagicWorks IT Solutions Pvt. Ltd.](https://magicworksitsolutions.com), and the ones I walk portfolio founders through inside Pillar 04 engagements. I call it **The Quarterly Review Framework**. Thirty minutes of preparation per question, ninety minutes for the whole review. The output is five specific decisions, not five status updates.",
+      "**Who this is for.** Founders running a business of ten or more people who hold a quarterly operating cadence. Operators inside larger firms who have quarterly ownership of a function. Investors who sit in portfolio company QBRs and want sharper questions than the ones they are usually handed.",
+      "**Who this is not for.** Teams smaller than ten people, where the quarterly rhythm is probably too slow to carry useful signal; for them, monthly reviews using a smaller version of this framework work better. Pre-revenue teams where the questions below do not yet have data to anchor them."
+    ],
+    sections: [
+      {
+        id: "sec-1",
+        heading: "The Quarterly Review Framework",
+        paragraphs: [
+          "Five questions, in order. Each question produces a specific decision. Each question has a common failure mode when it is skipped.",
+          "1. **What did this quarter prove?**",
+          "2. **What did this quarter disprove?**",
+          "3. **What moved in the market that we did not move?**",
+          "4. **What decision is now obvious that was not obvious ninety days ago?**",
+          "5. **What would a competent outsider change about this business, reading only this quarter's data?**",
+          "Walking through each one in order."
+        ]
+      },
+      {
+        id: "sec-2",
+        heading: "Question 1: What did this quarter prove?",
+        paragraphs: [
+          "The quarter is a hypothesis-testing window whether you treat it as one or not. Every quarter, your business tests a handful of hypotheses: this channel will scale, that pricing tier will convert, this hire will move the needle, that product change will reduce churn. By the end of the quarter, some of those hypotheses have evidence for them. Question 1 names which ones.",
+          "**The specific decision this produces.** Which validated hypotheses to invest further behind, and at what weight. A hypothesis that was going to receive 10% of next quarter's effort gets 25% if the quarter proved it; a hypothesis that was going to receive 25% stays at 25% if the proof was marginal.",
+          "**The common failure mode when skipped.** The business keeps investing proportionally across all its hypotheses rather than concentrating behind the ones with evidence. This looks like discipline from the inside; it looks like indecision from the outside.",
+          "**How to prepare for it.** Write down the three to five hypotheses the quarter tested. For each one, name the specific evidence from the quarter that validated or weakened it. Avoid \"it went well\"; name the metric that moved."
+        ]
+      },
+      {
+        id: "sec-3",
+        heading: "Question 2: What did this quarter disprove?",
+        paragraphs: [
+          "This is the question most QBRs skip. Disproving a hypothesis is operationally expensive because it requires letting go of something the business was previously built around. Marketing teams do not want to disprove the channel they argued for last quarter; founders do not want to disprove the pricing they defended to the board. Question 2 forces the disproof into the open.",
+          "**The specific decision this produces.** Which hypothesis to stop investing behind, at the latest by end of next quarter. Not pause. Not deprioritise. Stop. The language matters because \"pause\" tends to mean \"wait and see\" and the hypothesis quietly comes back the quarter after.",
+          "**The common failure mode when skipped.** The business keeps spending against hypotheses the data has already disproved, because no one has named the disproof out loud. Nine months later, someone in a budget meeting notices the line item and asks \"why are we still doing this.\" By then, three quarters of spend have gone into something the Q1 data already showed was not working.",
+          "**How to prepare for it.** The hardest question in the preparation. Name one thing the quarter disproved, specifically and with evidence. If you cannot find one, you probably did not look hard enough; every quarter disproves something."
+        ]
+      },
+      {
+        id: "sec-4",
+        heading: "Question 3: What moved in the market that we did not move?",
+        paragraphs: [
+          "Separates luck from skill. Every quarter contains external context the business did not cause: a competitor changed pricing, a platform launched a feature, a regulatory window opened, interest rates moved, a macro trend accelerated. Question 3 isolates that context so the internal numbers can be read against the right baseline.",
+          "**The specific decision this produces.** Whether to attribute the quarter's outperformance or underperformance to internal execution or external context. This decision is what should determine whether the team gets credit, whether the strategy is working, whether the next quarter's plan carries forward or shifts.",
+          "**The common failure mode when skipped.** The business over-rewards itself for tailwinds and under-corrects for headwinds. The CEO credits the team for a strong quarter that was actually driven by a competitor's self-inflicted wound; the team believes its own narrative and gets unprepared for the next quarter when the competitor has recovered.",
+          "**How to prepare for it.** List three to five market or competitive events from the quarter that materially affected the business. For each one, estimate the direction and rough magnitude of the effect. Leave your own execution out of the list; it belongs to Question 1 and Question 2."
+        ]
+      },
+      {
+        id: "sec-5",
+        heading: "Question 4: What decision is now obvious that was not obvious ninety days ago?",
+        paragraphs: [
+          "Every productive quarter makes at least one decision obvious that was not obvious at the quarter's start. The compounding of three months of data, three months of conversations, three months of market evidence narrows something that was previously ambiguous. Question 4 surfaces that decision so it does not get lost in the pile.",
+          "**The specific decision this produces.** The one decision that should be taken in the first two weeks of the next quarter, before the next quarter's demands compound on top. Naming it in the QBR puts it on the next quarter's plan rather than leaving it to drift.",
+          "**The common failure mode when skipped.** The obvious decision stays unmade. Three quarters later, someone asks why the business did not make that decision at the time, and the honest answer is \"we talked around it in the QBR and then moved on to the next agenda item.\" The decision eventually gets made under pressure, which is strictly worse than making it under hindsight.",
+          "**How to prepare for it.** Write down one decision that was ambiguous at the start of this quarter and is clear now. If you cannot name one, the quarter either did not produce much signal or you have not spent enough time reviewing the signal."
+        ]
+      },
+      {
+        id: "sec-6",
+        heading: "Question 5: What would a competent outsider change about this business, reading only this quarter's data?",
+        paragraphs: [
+          "The fresh-eyes test. An outsider reading only the quarter's data has no attachment to the decisions that produced it, no memory of the hypotheses the business has outgrown, no loyalty to the team members whose work is being judged. Question 5 forces the review to inhabit that outsider's view for ten minutes.",
+          "**The specific decision this produces.** The most uncomfortable one in the whole review. Usually a decision the team has already been dancing around: ending a client engagement, demoting or firing someone, killing a product line, pivoting a positioning. The outsider sees it immediately; the inside team has been working around it for months.",
+          "**The common failure mode when skipped.** The accumulated blind spots compound. The team gets good at not seeing them, which is a different thing from them not being there. By the time the uncomfortable decision becomes urgent, the business has spent six to twelve months of resources on avoidance.",
+          "**How to prepare for it.** Genuinely play the role. Write for ten minutes as the outsider. Do not soften. The point of Question 5 is to produce discomfort that is useful, not to survive it."
+        ]
+      },
+      {
+        id: "sec-7",
+        heading: "Three worked examples",
+        paragraphs: []
+      },
+      {
+        id: "sec-8",
+        heading: "Example 1: A quarterly review that caught a cohort reversal three months before the CFO would have",
+        paragraphs: [
+          "A client portfolio company I sit in on. Standard quarterly review would have shown aggregate revenue up 12% and headline retention in the mid-80s. The CFO was ready to present a clean quarter to the board.",
+          "Question 2 (what did this quarter disprove) surfaced that the newest customer cohort was showing retention in the low 70s, well below the model's assumption. The weighted average still looked good because older cohorts were carrying it. In three to six months, as the cohort mix shifted, the headline retention would have dropped and the board would have asked hard questions.",
+          "**The decision the question produced.** Change the onboarding sequence for the newest cohort before the board saw the aggregate drop. Done in Q+1, with measurable improvement in the Q+2 numbers.",
+          "Without Question 2, the disproof would have surfaced in the Q+2 or Q+3 board meeting under much worse conditions."
+        ]
+      },
+      {
+        id: "sec-9",
+        heading: "Example 2: A quarterly review that avoided a bad hire by reframing the question",
+        paragraphs: [
+          "A services business I was consulting with. The quarter's standard question 4 (where do we need to add headcount) produced an immediate answer: \"we need another senior consultant.\" Pipeline was strong, the team was stretched, the hire looked obvious.",
+          "Question 5 (what would a competent outsider change) reframed it. An outsider reading the quarter's data would have asked: \"why does the handover process between senior consultants and delivery teams take four weeks when it should take four days? Is the real problem that you need another senior person, or that your senior people are spending three weeks each on something a better process would compress?\"",
+          "**The decision the question produced.** Did not hire. Spent the quarter fixing the handover process. By Q+1, senior utilisation was up roughly 30% without the headcount addition. The hire that looked obvious in Q0 would have been a cost drag by Q+2."
+        ]
+      },
+      {
+        id: "sec-10",
+        heading: "Example 3: A MagicWorks quarterly review where Question 5 produced a client-fire decision",
+        paragraphs: [
+          "A specific internal review at MagicWorks IT Solutions Pvt. Ltd. earlier in 2026. Standard questions showed a particular client was profitable, paying on time, and growing their account quarter over quarter. By the four standard questions, nothing to review.",
+          "Question 5 (the outsider test) surfaced that the client relationship had become one-sided. MagicWorks was investing senior attention well beyond what the client's revenue justified, and the opportunity cost of that attention was visible in the next-highest-potential clients who were being underserved. An outsider reading only the quarter's attention-allocation data would have asked: \"why is 20% of your senior capacity going to a 7% revenue client?\"",
+          "**The decision the question produced.** Scaled the engagement back to what the revenue justified, which the client declined, which effectively ended the engagement. Reallocated the recovered senior capacity to two higher-potential clients. Next quarter's revenue from the two beneficiaries exceeded what the departing client had been paying.",
+          "Without Question 5, the standard four would have kept the client indefinitely."
+        ]
+      },
+      {
+        id: "sec-11",
+        heading: "The ninety-minute review",
+        paragraphs: [
+          "Thirty minutes of preparation per question (two and a half hours total), ninety minutes in the room. Five questions, five decisions, in order. If the review runs longer than ninety minutes, the questions have drifted into discussion of status rather than production of decisions. Reset to the next question.",
+          "The Quarterly Review Framework does not replace OKRs, KPI dashboards, or quarterly planning. It supplements them with the questions those tools do not natively ask. Run the standard four questions in the first half of the QBR; run these five in the second half. The second half will produce the decisions that matter.",
+          "For Indian founders entering Q1 2027 planning season this week, the five questions applied to the Q4 2026 data are the cleanest way to decide what Q1 should actually try to accomplish."
+        ]
+      },
+      {
+        id: "sec-12",
+        heading: "FAQ",
+        paragraphs: [
+          "**Why not just use the standard four questions?**",
+          "The standard four are necessary but not sufficient. They produce operational decisions (targets, hiring, spend reallocation) that keep the business running but do not force the business to reread what the quarter actually meant. Use both: the standard four for operational health, the Framework's five for strategic calibration.",
+          "**Does this replace OKRs?**",
+          "No. OKRs are a goal-setting and tracking system; the Framework is a review discipline. OKRs answer \"did we do what you said you would do\"; the Framework answers \"what did this quarter mean and what should we do differently next quarter.\" They operate on different layers.",
+          "**Can this be run by one person, or does it need the whole leadership team?**",
+          "Both work, differently. Run alone, the Framework produces the founder's or operator's own calibration: it surfaces the questions you have been avoiding with yourself. Run with the leadership team, it surfaces the questions the team has been avoiding with each other. The latter is more uncomfortable and more valuable. If you have never run the Framework, run it alone first to understand the shape; then bring it to the team.",
+          "**What is the minimum business maturity before this is useful?**",
+          "Roughly ten people, a year of operating history, a definable quarterly cadence. Below that, the quarterly window is too short to carry the kind of signal Questions 1 and 2 need. Monthly reviews using the same five questions compressed work better for earlier-stage businesses.",
+          "**How does this fit with annual planning?**",
+          "Run the Framework on Q4 data in the first week of January. The five decisions that come out of the Q4 review are the inputs to the annual plan, not outputs of it. Annual planning that starts from last quarter's five-question review is sharper than annual planning that starts from last year's targets.",
+          "**What if Question 2 does not produce a disproof?**",
+          "Look harder. Every quarter disproves something. If the review genuinely cannot find one disproof, the review has not spent enough time on the inconvenient data. The absence of a disproof is itself a signal: either the quarter had no new information in it (unlikely for any operating business), or the team is not looking at the information that would disprove things."
+        ]
+      },
+      {
+        id: "sec-13",
+        heading: "Related insights",
+        paragraphs: [
+          "- [The Attribution Honesty Framework](https://swapnilughade.com/blog/attribution-honesty-framework/)",
+          "- [The Advisory-Execution Compound](https://swapnilughade.com/writing/advisory-execution-compound/)",
+          "- [The Operating Band: why MagicWorks stays at 23 to 27 people](https://swapnilughade.com/blog/operating-band/)"
+        ]
+      }
+    ],
+    closingParagraphs: [
+      "**Sources and references.**\n\n- *The AI-Powered Google Ads System* (Swapnil Ughade and Mohan Chute, September 2026). The measurement discipline the Framework generalises from the ad-account level to the business-quarter level.\n- The Quarterly Review Framework is applied inside Pillar 04 (Marketplace and Platform Consultation) at MagicWorks IT Solutions Pvt. Ltd. on client quarterly cadences across 2026.",
+      "**About the author.** Swapnil Ughade is the Founder and Managing Director of [MagicWorks IT Solutions Pvt. Ltd.](https://magicworksitsolutions.com), an AI-first digital marketing agency in Pune, India. He is the author of *Two Algorithms, One Strategy* (April 2026) and, with Mohan Chute, *The AI-Powered Google Ads System* (September 2026). He writes weekly on [swapnilughade.com](https://swapnilughade.com)."
+    ],
+    footerNote: "Most quarterly business reviews answer four questions nobody really asked and skip the one question the quarter actually turned on. Five questions, ninety minutes, five specific decisions.",
+    content: [
+      "Most quarterly business reviews answer four questions nobody really asked and skip the one question the quarter actually turned on. Five questions I run every quarter, each paired with the specific decision it is designed to produce.",
+      "The Quarterly Review Framework is five questions, each paired with the specific decision it is designed to produce and the common failure mode when it is skipped."
+    ],
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://swapnilughade.com/blog/quarterly-review-framework/#article",
+          image: "https://swapnilughade.com/og-image.png",
+          headline: "The Quarterly Review Framework: five questions to ask every quarter instead of the ones everyone asks",
+          description: "Most quarterly business reviews answer four questions nobody really asked and skip the one question the quarter actually turned on. Five questions I run every quarter, each paired with the specific decision it is designed to produce.",
+          datePublished: "2026-12-17T08:30:00+05:30",
+          dateModified: "2026-12-17T08:30:00+05:30",
+          inLanguage: "en-IN",
+          wordCount: 2537,
+          articleSection: "Consultancy",
+          keywords: "quarterly business review framework, five-question quarterly review, Q1 planning framework India, quarterly review alternative to OKRs",
+          about: {
+            "@type": "Thing",
+            name: "The Quarterly Review Framework",
+            description: "A five-question quarterly business review discipline that produces decisions rather than status updates"
+          },
+          author: {
+            "@id": "https://swapnilughade.com/#person"
+          },
+          publisher: {
+            "@id": "https://swapnilughade.com/#organization"
+          },
+          mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": "https://swapnilughade.com/blog/quarterly-review-framework/"
+          },
+          isPartOf: {
+            "@type": "Blog",
+            "@id": "https://swapnilughade.com/blog/#blog"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://swapnilughade.com/blog/quarterly-review-framework/#faq",
+          mainEntity: [
+            {
+              "@type": "Question",
+              name: "Why not just use the standard four questions?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "The standard four are necessary but not sufficient. They produce operational decisions but do not force the business to reread what the quarter actually meant. Use both: the standard four for operational health, the Framework's five for strategic calibration."
+              }
+            },
+            {
+              "@type": "Question",
+              name: "Does this replace OKRs?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "No. OKRs are a goal-setting and tracking system; the Framework is a review discipline. OKRs answer whether you did what you said you would do; the Framework answers what the quarter meant and what should change."
+              }
+            },
+            {
+              "@type": "Question",
+              name: "Can this be run by one person, or does it need the whole leadership team?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Both work, differently. Alone, the Framework produces the founder's own calibration. With the team, it surfaces questions the team has been avoiding with each other. The latter is more uncomfortable and more valuable."
+              }
+            },
+            {
+              "@type": "Question",
+              name: "What is the minimum business maturity before this is useful?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Roughly ten people, a year of operating history, a definable quarterly cadence. Below that, the quarterly window is too short to carry useful signal; monthly reviews using a compressed version of the same five questions work better."
+              }
+            },
+            {
+              "@type": "Question",
+              name: "How does this fit with annual planning?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Run the Framework on Q4 data in the first week of January. The five decisions that come out of the Q4 review are the inputs to the annual plan, not outputs of it."
+              }
+            },
+            {
+              "@type": "Question",
+              name: "What if Question 2 does not produce a disproof?",
+              acceptedAnswer: {
+                "@type": "Answer",
+                text: "Look harder. Every quarter disproves something. The absence of a disproof is itself a signal that the team has not spent enough time on the inconvenient data."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://swapnilughade.com/#person",
+          name: "Swapnil Ughade",
+          givenName: "Swapnil",
+          familyName: "Ughade",
+          jobTitle: "Founder and Managing Director",
+          worksFor: {
+            "@type": "Organization",
+            "@id": "https://magicworksitsolutions.com/#organization",
+            name: "MagicWorks IT Solutions Pvt. Ltd.",
+            url: "https://magicworksitsolutions.com"
+          },
+          url: "https://swapnilughade.com",
+          sameAs: [
+            "https://www.linkedin.com/in/swapnilughade",
+            "https://www.amazon.in/stores/Swapnil-Ughade/author"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://swapnilughade.com/#organization",
+          name: "Swapnil Ughade",
+          url: "https://swapnilughade.com",
+          founder: {
+            "@id": "https://swapnilughade.com/#person"
+          }
+        }
+      ]
+    }
+  },
+  {
+    slug: "three-decisions-that-aged-well-2026",
+    title: "Three decisions that aged well: a year inside MagicWorks IT Solutions Pvt. Ltd.",
+    titleEm: "aged well",
+    category: "Operator's Diary",
+    pillar: "Operator's Diary",
+    publishDate: "2026-12-21",
+    publishTime: "08:30 IST",
+    updatedDate: "2026-12-21",
+    publishedAt: "21 December 2026",
+    readingTime: "6 min read",
+    canonicalUrl: "https://swapnilughade.com/writing/three-decisions-that-aged-well-2026/",
+    ogImage: "/og-image.png",
+    metaDescription: "Three decisions made inside MagicWorks IT Solutions Pvt. Ltd. across 2026 that look right from this end of the year. Each one was non-obvious at the time. Each one bought something I did not know I would need by December.",
+    blurb: "Three decisions made inside MagicWorks IT Solutions Pvt. Ltd. across 2026 that look right from this end of the year. Each one was non-obvious at the time. Each one bought something I did not know I would need by December.",
+    lead: "Three decisions made inside MagicWorks IT Solutions Pvt. Ltd. across 2026 look right from this end of the year. Each one was non-obvious at the time. Each one bought something I did not know I would need by December.",
+    keyTakeaways: [
+      "Three decisions made inside MagicWorks IT Solutions Pvt. Ltd. across 2026 look right from this end of the year. Launching MagicFlow AI before the roadmap was complete. Declining to build an implementation team around MFA. Co-authoring the second book with Mohan Chute rather than publishing solo. Each one carried a visible short-term cost that the obvious alternative did not. Each one bought something harder to name in advance. The last section names the decision rule I will carry into 2027."
+    ],
+    introParagraphs: [
+      "Three decisions made inside [MagicWorks IT Solutions Pvt. Ltd.](https://magicworksitsolutions.com) across 2026 look right from this end of the year. Each one was non-obvious at the time. Each one bought something I did not know I would need by December.",
+      "This essay names them. Not as a framework, which would be overbuilding on three data points. As three specific calls I am willing to defend publicly, with the specifics attached, because honest self-review is the discipline I asked for in the first essay of this month.",
+      "The three share one property. At the time they were made, each decision carried a visible short-term cost that the obvious alternative did not. The critique of all three was some version of \"that is leaving money on the table.\" From December, all three turned out to have been investing money the obvious path would have spent."
+    ],
+    sections: [
+      {
+        id: "sec-1",
+        heading: "Decision 1: launching MagicFlow AI in May before the roadmap was complete",
+        paragraphs: [
+          "[MagicFlow AI](https://magicflowai.io) launched publicly in May 2026 as a multi-tenant AI chatbot SaaS available to any Indian SME on subscription. The decision that made the launch happen when it did, rather than three to six months later when more of the planned feature set would have been ready, was mine.",
+          "The obvious decision was to wait. The product-marketing literature says to wait. There was a legitimate case for waiting that several people on the team would have supported: ship the complete thing, not the working-but-incomplete thing. \"Incomplete\" is the word; the product worked, it just did not yet carry everything it was planned to carry.",
+          "The decision was to launch anyway, with the trade-off named explicitly. Early customers would find gaps. We would need to prioritise their complaints over our internal roadmap for the first quarter after launch.",
+          "What it bought. The customers who signed up through the launch window taught us things about Indian SME chatbot adoption that no amount of internal testing would have surfaced. The next version of MagicFlow AI was designed around their usage patterns rather than our assumptions. The product is market-fit at the end of 2026 in a way it was not internal-fit in May.",
+          "Why it was non-obvious. The visible cost of launching early was reputational: the first customers would see a less complete product, and we would get critique. The invisible cost of launching late was strategic: we would have built the next version on our assumptions rather than theirs. The product would have shipped in late 2026 looking more polished and less wanted."
+        ]
+      },
+      {
+        id: "sec-2",
+        heading: "Decision 2: not building an implementation team around MagicFlow AI",
+        paragraphs: [
+          "Through the second half of 2026, as MagicFlow AI gained traction, clients began asking MagicWorks IT Solutions Pvt. Ltd. to deploy MFA for them as a managed service. The demand was real. Running the math, a small implementation team would have absorbed most of it at reasonable margin and would have grown MagicWorks past the operating ceiling I wrote about in [The Operating Band](https://swapnilughade.com/blog/operating-band/) earlier this month.",
+          "The obvious decision was to hire the team. Several portfolio founders I talked to that quarter said the hire was the right move. The margin was workable. The demand was clear. The ask was legible.",
+          "The decision was not to hire. Senior MagicFlow AI engineering attention went instead into improving the self-serve onboarding inside the product, so clients could deploy without the implementation team. The deferred revenue was real; the specific number is inside the P&L and is not for this essay.",
+          "What it bought. The improved self-serve onboarding is now permanently inside the product. It serves every new signup, not only the clients who would have required the implementation team. It also preserved the MFA margin profile that makes the SaaS economics work. A 30% implementation-services component would have moved the product's gross margin from software to services, which would have changed what MagicFlow AI is as a business.",
+          "Why it was non-obvious. The visible cost was lost revenue in the near quarters. The invisible cost of taking the revenue was changing the business model under MFA from product to product-plus-services. That would have made the Stage 3 compound (described in [The Services-to-Products Compound](https://swapnilughade.com/blog/services-to-products-compound/)) harder to hold, not easier. I could not have named it that cleanly at the time."
+        ]
+      },
+      {
+        id: "sec-3",
+        heading: "Decision 3: co-authoring The AI-Powered Google Ads System with Mohan Chute",
+        paragraphs: [
+          "I published *Two Algorithms, One Strategy* in April 2026 as a solo author. It performed as expected. The second book, *The AI-Powered Google Ads System*, published in September, would have been easier to produce as a second solo book. The structure was there from the first one. The distribution channels were open. The author identity was established.",
+          "The decision was to co-author with Mohan Chute, Chief Marketing and AI Officer at MagicWorks. The visible cost was a shared byline, which reduces the author credit on the spine by exactly 50% in the literal accounting. The personal-brand case for a second solo book was easy to make.",
+          "The decision was to make the book better rather than to make the author entity more concentrated.",
+          "What it bought. The book is sharper than a solo second book would have been. Mohan's operating depth on Google Ads is categorically different from mine, and the frameworks in the book reflect two practitioners thinking against each other rather than one practitioner thinking alone against the material.",
+          "It also bought something I did not plan for. The co-authorship created a shared author identity inside the firm that has changed how MagicWorks presents its thinking to the market. The next book, if there is one, will probably also be co-authored. For the same reason.",
+          "Why it was non-obvious. Personal-brand logic said the solo book would compound faster. Book-quality logic said the co-authored book would be better. I gave book-quality logic the call. From December, book-quality logic was right."
+        ]
+      },
+      {
+        id: "sec-4",
+        heading: "The decision rule for 2027",
+        paragraphs: [
+          "Three decisions do not make a framework. But the three share a shape.",
+          "Each decision was one where the obvious path and the harder path diverged on the short-term P&L or the short-term credit. Each decision had a legitimate internal case for the obvious path, because the obvious path was the one the professional standards of the industry defended. Each decision required accepting visible cost in exchange for something I could not fully name in advance.",
+          "The rule I will carry into 2027: when the obvious path and the harder path diverge on short-term optics, and the harder path buys something I can at least partly name in strategic terms even if not in rupees, prefer the harder path. When they diverge on short-term P&L and I cannot name what the harder path buys, do not prefer it blindly. The rule is only useful when the second half holds.",
+          "By December 2027, I will know if I applied the rule correctly to the decisions currently in flight. Next year's Three decisions essay will say.",
+          "For now, these three."
+        ]
+      }
+    ],
+    closingParagraphs: [
+      "**Sources and references.**\n\n- [MagicFlow AI](https://magicflowai.io) publicly launched May 2026 as a multi-tenant AI chatbot SaaS for Indian SMEs.\n- MagicFlow AI is a sibling brand inside MagicWorks IT Solutions Pvt. Ltd.\n- Mohan Chute is Chief Marketing and AI Officer at MagicWorks and co-author of *The AI-Powered Google Ads System* (September 2026).\n- Related essay: [Eight months with *Two Algorithms, One Strategy*](https://swapnilughade.com/writing/two-algorithms-eight-month-review/) (Mon 14 December 2026). The honest-self-review discipline this piece carries forward.\n- Related blog: [The Operating Band](https://swapnilughade.com/blog/operating-band/) (November 2026). The framework that Decision 2 operates inside.\n- Related blog: [The Services-to-Products Compound](https://swapnilughade.com/blog/services-to-products-compound/) (November 2026). The economic logic that Decision 2 preserves.\n- Related essay: [The Four-Role Identity](https://swapnilughade.com/writing/four-role-identity/) (November 2026). The operator-investor-author frame the three decisions distribute across.",
+      "**About the author.** Swapnil Ughade is the Founder and Managing Director of [MagicWorks IT Solutions Pvt. Ltd.](https://magicworksitsolutions.com), an AI-first digital marketing agency in Pune, India. He is the author of *Two Algorithms, One Strategy* (April 2026) and, with Mohan Chute, *The AI-Powered Google Ads System* (September 2026). He writes weekly on [swapnilughade.com](https://swapnilughade.com)."
+    ],
+    footerNote: "Each decision required accepting visible short-term cost in exchange for something harder to name in advance. When the harder path buys something strategic, prefer the harder path.",
+    content: [
+      "Three decisions made inside MagicWorks IT Solutions Pvt. Ltd. across 2026 that look right from this end of the year. Each one was non-obvious at the time. Each one bought something I did not know I would need by December.",
+      "Launching MagicFlow AI early, declining to build an implementation services team around MFA, and co-authoring The AI-Powered Google Ads System with Mohan Chute."
+    ],
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://swapnilughade.com/writing/three-decisions-that-aged-well-2026/#article",
+          image: "https://swapnilughade.com/og-image.png",
+          headline: "Three decisions that aged well: a year inside MagicWorks IT Solutions Pvt. Ltd.",
+          description: "Three decisions made inside MagicWorks IT Solutions Pvt. Ltd. across 2026 that look right from this end of the year. Each one was non-obvious at the time. Each one bought something I did not know I would need by December.",
+          datePublished: "2026-12-21T08:30:00+05:30",
+          dateModified: "2026-12-21T08:30:00+05:30",
+          inLanguage: "en-IN",
+          wordCount: 1372,
+          articleSection: "Operator's Diary",
+          keywords: "year-end agency review 2026, operator year review MagicWorks, founder decisions 2026 India, agency year-end reflection",
+          author: {
+            "@id": "https://swapnilughade.com/#person"
+          },
+          publisher: {
+            "@id": "https://swapnilughade.com/#organization"
+          },
+          mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": "https://swapnilughade.com/writing/three-decisions-that-aged-well-2026/"
+          },
+          isPartOf: {
+            "@type": "Blog",
+            "@id": "https://swapnilughade.com/writing/#blog"
+          },
+          mentions: [
+            {
+              "@type": "Organization",
+              name: "MagicFlow AI",
+              url: "https://magicflowai.io"
+            },
+            {
+              "@type": "Person",
+              name: "Mohan Chute",
+              jobTitle: "Chief Marketing and AI Officer at MagicWorks"
+            }
+          ],
+          citation: [
+            {
+              "@type": "Book",
+              name: "Two Algorithms, One Strategy",
+              author: "Swapnil Ughade",
+              datePublished: "2026-04"
+            },
+            {
+              "@type": "Book",
+              name: "The AI-Powered Google Ads System",
+              author: ["Swapnil Ughade", "Mohan Chute"],
+              datePublished: "2026-09"
+            }
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://swapnilughade.com/#person",
+          name: "Swapnil Ughade",
+          givenName: "Swapnil",
+          familyName: "Ughade",
+          jobTitle: "Founder and Managing Director",
+          worksFor: {
+            "@type": "Organization",
+            "@id": "https://magicworksitsolutions.com/#organization",
+            name: "MagicWorks IT Solutions Pvt. Ltd.",
+            url: "https://magicworksitsolutions.com"
+          },
+          url: "https://swapnilughade.com",
+          sameAs: [
+            "https://www.linkedin.com/in/swapnilughade",
+            "https://www.amazon.in/stores/Swapnil-Ughade/author"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://swapnilughade.com/#organization",
+          name: "Swapnil Ughade",
+          url: "https://swapnilughade.com",
+          founder: {
+            "@id": "https://swapnilughade.com/#person"
+          }
+        }
+      ]
+    }
   }
 ];
 
-// Helper: Check if article is published as of right now (respects publishTime or defaults to 11:00:00 IST for Nov/Dec, 09:00:00 IST for Oct)
-export function isArticlePublished(article: ArticleData, nowMs: number = Date.now()): boolean {
-  if (!article.publishDate) return true;
+export function getArticlePublishTimestamp(article: ArticleData): number {
   let timeStr = '11:00:00+05:30';
   if (article.publishTime) {
     if (article.publishTime.includes('+') || article.publishTime.includes('Z')) {
@@ -2838,7 +3559,13 @@ export function isArticlePublished(article: ArticleData, nowMs: number = Date.no
   } else if (article.publishDate < '2026-11-01') {
     timeStr = '09:00:00+05:30';
   }
-  const scheduledTimestamp = new Date(`${article.publishDate}T${timeStr}`).getTime();
+  return new Date(`${article.publishDate}T${timeStr}`).getTime();
+}
+
+// Helper: Check if article is published as of right now (respects publishTime or defaults to 11:00:00 IST for Nov/Dec, 09:00:00 IST for Oct)
+export function isArticlePublished(article: ArticleData, nowMs: number = Date.now()): boolean {
+  if (!article.publishDate) return true;
+  const scheduledTimestamp = getArticlePublishTimestamp(article);
   return nowMs >= scheduledTimestamp;
 }
 

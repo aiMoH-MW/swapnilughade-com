@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getPublishedArticles } from '@/lib/content-data';
+import { getPublishedArticles, getArticlePublishTimestamp } from '@/lib/content-data';
 
 export const revalidate = 300;
 
@@ -21,7 +21,7 @@ export async function GET() {
 
   const itemsXml = publishedArticles
     .map((art) => {
-      const pubDateGmt = new Date(`${art.publishDate}T09:00:00+05:30`).toUTCString();
+      const pubDateGmt = new Date(getArticlePublishTimestamp(art)).toUTCString();
       return `    <item>
       <title>${escapeXml(art.title)}</title>
       <link>https://swapnilughade.com/writing/${art.slug}</link>

@@ -201,6 +201,15 @@ export default async function ArticlePage({ params }: Props) {
             </div>
           ))}
 
+          {/* Optional Article CTA Button */}
+          {article.cta && (
+            <div style={{ margin: '36px 0 8px' }}>
+              <Link href={article.cta.href} className="btn primary">
+                {article.cta.label}
+              </Link>
+            </div>
+          )}
+
           {/* Flourish Divider */}
           <div className="flourish">
             <FlourishSvg />

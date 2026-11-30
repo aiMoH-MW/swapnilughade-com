@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { getPublishedArticles } from '@/lib/content-data';
+import { getPublishedPlaybooks } from '@/lib/playbooks-data';
 
 export const revalidate = 300;
 
@@ -8,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
 
   const publishedArticles = getPublishedArticles();
+  const publishedPlaybooks = getPublishedPlaybooks();
 
   const staticPages: MetadataRoute.Sitemap = [
     { url: baseUrl, lastModified: now, changeFrequency: 'weekly', priority: 1.0 },
@@ -28,6 +30,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/contact`, lastModified: now, changeFrequency: 'yearly', priority: 0.6 },
   ];
 
+  const playbookPages: MetadataRoute.Sitemap =
+    publishedPlaybooks.length > 0
+      ? [
+          { url: `${baseUrl}/playbooks`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+          ...publishedPlaybooks.map((pb) => ({
+            url: `${baseUrl}/playbooks/${pb.slug}`,
+            lastModified: new Date(pb.publishDate),
+            changeFrequency: 'monthly' as const,
+            priority: 0.9,
+          })),
+        ]
+      : [];
+
   const articlePages: MetadataRoute.Sitemap = publishedArticles.map((art) => ({
     url: `${baseUrl}/writing/${art.slug}`,
     lastModified: new Date(art.updatedDate || art.publishDate),
@@ -35,5 +50,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticPages, ...articlePages];
+  return [...staticPages, ...playbookPages, ...articlePages];
 }
