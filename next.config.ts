@@ -31,6 +31,20 @@ const nextConfig: NextConfig = {
       'tailwind-merge',
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: '/writing/festive-quarter-six-adjustments',
+        destination: '/writing/festive-quarter-ad-account-six-adjustments-before-diwali',
+        permanent: true,
+      },
+      {
+        source: '/blog/festive-quarter-six-adjustments',
+        destination: '/writing/festive-quarter-ad-account-six-adjustments-before-diwali',
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       {

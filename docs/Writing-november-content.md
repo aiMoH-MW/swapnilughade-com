@@ -1367,7 +1367,7 @@ Thirty minutes per report. It is not slow. What is slow is the follow-up meeting
 
 - [The three questions before every ad account audit](https://swapnilughade.com/writing/three-questions-before-every-ad-account-audit/)
 - [The AEO Audit: what to check before your content gets cited by AI search](https://swapnilughade.com/blog/aeo-audit/)
-- [The festive-quarter ad account: six adjustments before Diwali](https://swapnilughade.com/writing/festive-quarter-six-adjustments/)
+- [The festive-quarter ad account: six adjustments before Diwali](https://swapnilughade.com/writing/festive-quarter-ad-account-six-adjustments-before-diwali)
 
 ---
 
@@ -1584,7 +1584,7 @@ Second, the execution carries the strategic context. The team shipping ads knows
 
 Third, accountability sits in one place. The client does not have to arbitrate between the advisor and the executor. The desk that recommended is the desk that executed and the desk that owns the outcome. There is no second vendor to blame when the number does not move.
 
-[MagicWorks IT Solutions Pvt. Ltd.](https://magicworksitsolutions.com) runs on this compound. [The three questions before every ad account audit](https://swapnilughade.com/writing/three-questions-before-every-ad-account-audit/), described in an October essay, is advisory work. [The six festive-quarter adjustments](https://swapnilughade.com/writing/festive-quarter-six-adjustments/), also October, is execution work. The two sit under the same roof, the same account team, the same P&L. Clients buy both or they buy neither.
+[MagicWorks IT Solutions Pvt. Ltd.](https://magicworksitsolutions.com) runs on this compound. [The three questions before every ad account audit](https://swapnilughade.com/writing/three-questions-before-every-ad-account-audit/), described in an October essay, is advisory work. [The six festive-quarter adjustments](https://swapnilughade.com/writing/festive-quarter-ad-account-six-adjustments-before-diwali), also October, is execution work. The two sit under the same roof, the same account team, the same P&L. Clients buy both or they buy neither.
 
 ## Trust-density
 
@@ -1621,7 +1621,7 @@ The one-question test is the pre-engagement protection against discovering it tw
 ## Sources and references
 
 - Related essay: [The three questions before every ad account audit](https://swapnilughade.com/writing/three-questions-before-every-ad-account-audit/) (October 2026). The audit framework is the advisory half of the compound.
-- Related essay: [The festive-quarter ad account: six adjustments before Diwali](https://swapnilughade.com/writing/festive-quarter-six-adjustments/) (October 2026). The six adjustments are the execution half of the compound.
+- Related essay: [The festive-quarter ad account: six adjustments before Diwali](https://swapnilughade.com/writing/festive-quarter-ad-account-six-adjustments-before-diwali) (October 2026). The six adjustments are the execution half of the compound.
 - Related blog: [The Attribution Honesty Framework](https://swapnilughade.com/blog/attribution-honesty-framework/) (November 2026). The reporting discipline that sits downstream of both halves.
 - *The AI-Powered Google Ads System* (Swapnil Ughade and Mohan Chute, September 2026) is a compound artifact: half strategy, half execution, written together because the two cannot be separated in practice.
 
