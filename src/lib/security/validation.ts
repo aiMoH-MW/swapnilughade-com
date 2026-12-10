@@ -9,7 +9,7 @@ export async function verifyTurnstileToken(
   token?: string,
   remoteIp?: string
 ): Promise<{ success: boolean; error?: string }> {
-  const secretKey = process.env.TURNSTILE_SECRET_KEY;
+  const secretKey = process.env.TURNSTILE_SECRET_KEY?.trim();
 
   // If secret key is not configured (e.g., local dev before keys are set), allow with a warning
   if (!secretKey || secretKey.includes('placeholder')) {
@@ -17,14 +17,15 @@ export async function verifyTurnstileToken(
     return { success: true };
   }
 
-  if (!token) {
+  const trimmedToken = token?.trim();
+  if (!trimmedToken) {
     return { success: false, error: 'CAPTCHA token is missing.' };
   }
 
   try {
     const formData = new URLSearchParams();
     formData.append('secret', secretKey);
-    formData.append('response', token);
+    formData.append('response', trimmedToken);
     if (remoteIp) {
       formData.append('remoteip', remoteIp);
     }

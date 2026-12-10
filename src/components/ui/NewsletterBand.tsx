@@ -7,6 +7,8 @@ export function NewsletterBand() {
   const [email, setEmail] = useState("");
   const [honeypot, setHoneypot] = useState("");
   const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileError, setTurnstileError] = useState("");
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
   const [renderedAt, setRenderedAt] = useState<number>(0);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [msg, setMsg] = useState("");
@@ -18,6 +20,15 @@ export function NewsletterBand() {
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!email) return;
+    if (!turnstileToken) {
+      setStatus("error");
+      setMsg(
+        turnstileError
+          ? "Security verification failed to load. Please refresh the page or disable script blockers, then try again."
+          : "Security verification is still loading. Please wait a moment and try again."
+      );
+      return;
+    }
     setStatus("loading");
 
     try {
@@ -41,10 +52,12 @@ export function NewsletterBand() {
       } else {
         setStatus("error");
         setMsg(data.error || "Subscription failed. Please try again.");
+        setTurnstileResetKey((prev) => prev + 1);
       }
     } catch {
       setStatus("error");
       setMsg("An error occurred. Please try again.");
+      setTurnstileResetKey((prev) => prev + 1);
     }
   }
 
@@ -96,9 +109,14 @@ export function NewsletterBand() {
           />
 
           <TurnstileWidget
-            onVerify={(token) => setTurnstileToken(token)}
+            onVerify={(token) => {
+              setTurnstileToken(token);
+              if (token) setTurnstileError("");
+            }}
+            onError={(err) => setTurnstileError(err)}
             size="invisible"
             theme="dark"
+            resetKey={turnstileResetKey}
           />
 
           <button

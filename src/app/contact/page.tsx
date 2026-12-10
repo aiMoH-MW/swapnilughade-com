@@ -8,6 +8,8 @@ export default function ContactPage() {
   const [form, setForm] = useState({ name: '', email: '', purpose: 'speaking', message: '' });
   const [honeypot, setHoneypot] = useState('');
   const [turnstileToken, setTurnstileToken] = useState('');
+  const [turnstileError, setTurnstileError] = useState('');
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
   const [renderedAt, setRenderedAt] = useState<number>(0);
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
   const [msg, setMsg] = useState('');
@@ -18,6 +20,15 @@ export default function ContactPage() {
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
+    if (!turnstileToken) {
+      setStatus('error');
+      setMsg(
+        turnstileError
+          ? 'Security verification failed to load. Please refresh the page or disable script blockers, then try again.'
+          : 'Security verification is still loading. Please wait a moment and try again.'
+      );
+      return;
+    }
     setStatus('loading');
 
     try {
@@ -37,13 +48,16 @@ export default function ContactPage() {
         setMsg('Thank you. Your message has been dispatched to Swapnil Ughade.');
         setForm({ name: '', email: '', purpose: 'speaking', message: '' });
         setHoneypot('');
+        setTurnstileResetKey((prev) => prev + 1);
       } else {
         setStatus('error');
         setMsg(data.error || 'Failed to submit inquiry.');
+        setTurnstileResetKey((prev) => prev + 1);
       }
     } catch {
       setStatus('error');
       setMsg('An error occurred while transmitting your message.');
+      setTurnstileResetKey((prev) => prev + 1);
     }
   }
 
@@ -145,9 +159,14 @@ export default function ContactPage() {
               </div>
 
               <TurnstileWidget
-                onVerify={(token) => setTurnstileToken(token)}
+                onVerify={(token) => {
+                  setTurnstileToken(token);
+                  if (token) setTurnstileError('');
+                }}
+                onError={(err) => setTurnstileError(err)}
                 theme="light"
                 size="flexible"
+                resetKey={turnstileResetKey}
               />
 
               <button type="submit" disabled={status === 'loading'} className="btn primary" style={{ justifyContent: 'center', width: '100%' }}>

@@ -1,6 +1,8 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
+
+type TurnstileRenderSize = 'normal' | 'compact' | 'flexible';
 
 declare global {
   interface Window {
@@ -11,9 +13,9 @@ declare global {
           sitekey: string;
           theme?: 'light' | 'dark' | 'auto';
           callback?: (token: string) => void;
-          'error-callback'?: (error: any) => void;
+          'error-callback'?: (error: unknown) => void;
           'expired-callback'?: () => void;
-          size?: 'normal' | 'compact' | 'flexible' | 'invisible';
+          size?: TurnstileRenderSize;
         }
       ) => string;
       reset: (widgetId: string) => void;
@@ -27,7 +29,8 @@ interface TurnstileWidgetProps {
   onVerify: (token: string) => void;
   onError?: (error: string) => void;
   theme?: 'light' | 'dark' | 'auto';
-  size?: 'normal' | 'compact' | 'flexible' | 'invisible';
+  size?: TurnstileRenderSize | 'invisible';
+  resetKey?: number;
   className?: string;
 }
 
@@ -36,68 +39,96 @@ export function TurnstileWidget({
   onError,
   theme = 'auto',
   size = 'flexible',
+  resetKey = 0,
   className = '',
 }: TurnstileWidgetProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const widgetIdRef = useRef<string | null>(null);
-  const [isLoaded, setIsLoaded] = useState(false);
+  const onVerifyRef = useRef(onVerify);
+  const onErrorRef = useRef(onError);
 
-  const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || '';
+  useEffect(() => {
+    onVerifyRef.current = onVerify;
+    onErrorRef.current = onError;
+  }, [onVerify, onError]);
+
+  const siteKey = (process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || '').trim();
+  // Cloudflare Turnstile only accepts 'normal' | 'compact' | 'flexible' in render().
+  // Passing 'invisible' throws a TurnstileError; widget visibility is controlled in the Cloudflare Dashboard.
+  const renderSize: TurnstileRenderSize = size === 'invisible' ? 'flexible' : size;
 
   useEffect(() => {
     // If no site key is provided (e.g. dev environment before keys set), bypass gracefully
     if (!siteKey || siteKey.includes('placeholder')) {
-      onVerify('dev-mock-turnstile-token');
+      onVerifyRef.current('dev-mock-turnstile-token');
       return;
     }
 
     let isMounted = true;
+    let attachedScript: HTMLScriptElement | null = null;
 
     function initTurnstile() {
-      if (!window.turnstile || !containerRef.current || widgetIdRef.current) return;
+      if (!isMounted || !window.turnstile || !containerRef.current || widgetIdRef.current) return;
       try {
         const id = window.turnstile.render(containerRef.current, {
           sitekey: siteKey,
           theme,
-          size,
+          size: renderSize,
           callback: (token: string) => {
-            if (isMounted) onVerify(token);
+            if (isMounted) onVerifyRef.current(token);
           },
-          'error-callback': (err: any) => {
-            if (isMounted && onError) onError(typeof err === 'string' ? err : 'Turnstile error');
+          'error-callback': (err: unknown) => {
+            if (isMounted) {
+              onVerifyRef.current('');
+              onErrorRef.current?.(typeof err === 'string' ? err : 'Turnstile error');
+            }
           },
           'expired-callback': () => {
-            if (isMounted) onVerify('');
+            if (isMounted) onVerifyRef.current('');
           },
         });
         widgetIdRef.current = id;
-        setIsLoaded(true);
       } catch (err) {
         console.warn('[Turnstile] Render warning:', err);
+        if (isMounted) {
+          onErrorRef.current?.(err instanceof Error ? err.message : 'Turnstile render failed');
+        }
+      }
+    }
+
+    function handleScriptError() {
+      if (isMounted) {
+        onErrorRef.current?.('Failed to load security verification script.');
       }
     }
 
     if (window.turnstile) {
       initTurnstile();
     } else {
-      const existingScript = document.getElementById('cloudflare-turnstile-script');
+      const existingScript = document.getElementById('cloudflare-turnstile-script') as HTMLScriptElement | null;
       if (!existingScript) {
         const script = document.createElement('script');
         script.id = 'cloudflare-turnstile-script';
         script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
         script.async = true;
         script.defer = true;
-        script.onload = () => {
-          if (isMounted) initTurnstile();
-        };
+        script.addEventListener('load', initTurnstile);
+        script.addEventListener('error', handleScriptError);
         document.head.appendChild(script);
+        attachedScript = script;
       } else {
         existingScript.addEventListener('load', initTurnstile);
+        existingScript.addEventListener('error', handleScriptError);
+        attachedScript = existingScript;
       }
     }
 
     return () => {
       isMounted = false;
+      if (attachedScript) {
+        attachedScript.removeEventListener('load', initTurnstile);
+        attachedScript.removeEventListener('error', handleScriptError);
+      }
       if (widgetIdRef.current && window.turnstile) {
         try {
           window.turnstile.remove(widgetIdRef.current);
@@ -107,7 +138,23 @@ export function TurnstileWidget({
         }
       }
     };
-  }, [siteKey, theme, size, onVerify, onError]);
+  }, [siteKey, theme, renderSize]);
+
+  useEffect(() => {
+    if (resetKey === 0) return;
+    if (!siteKey || siteKey.includes('placeholder')) {
+      onVerifyRef.current('dev-mock-turnstile-token');
+      return;
+    }
+    if (widgetIdRef.current && window.turnstile) {
+      try {
+        onVerifyRef.current('');
+        window.turnstile.reset(widgetIdRef.current);
+      } catch {
+        // ignore reset errors
+      }
+    }
+  }, [resetKey, siteKey]);
 
   if (!siteKey || siteKey.includes('placeholder')) {
     return null;

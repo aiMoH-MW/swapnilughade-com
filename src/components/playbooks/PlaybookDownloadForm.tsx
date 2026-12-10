@@ -1,7 +1,11 @@
 'use client';
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useSyncExternalStore } from 'react';
 import { TurnstileWidget } from '@/components/ui/TurnstileWidget';
+
+const emptySubscribe = () => () => {};
+const getDownloadedParam = () => new URLSearchParams(window.location.search).get('downloaded') === 'true';
+const getServerDownloadedParam = () => false;
 
 interface PlaybookDownloadFormProps {
   endpoint?: string;
@@ -12,11 +16,18 @@ export function PlaybookDownloadForm({
   endpoint = '/api/playbooks/founder-author/subscribe',
   initialDownloaded = false,
 }: PlaybookDownloadFormProps) {
+  const downloadedFromQuery = useSyncExternalStore(
+    emptySubscribe,
+    getDownloadedParam,
+    getServerDownloadedParam
+  );
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [company, setCompany] = useState('');
   const [honeypot, setHoneypot] = useState('');
   const [turnstileToken, setTurnstileToken] = useState('');
+  const [turnstileError, setTurnstileError] = useState('');
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
   const renderedAtRef = useRef<number>(0);
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>(
     initialDownloaded ? 'success' : 'idle'
@@ -40,6 +51,15 @@ export function PlaybookDownloadForm({
       setErrorMsg('Please enter a valid email address.');
       return;
     }
+    if (!turnstileToken) {
+      setStatus('error');
+      setErrorMsg(
+        turnstileError
+          ? 'Security verification failed to load. Please refresh the page or disable script blockers, then try again.'
+          : 'Security verification is still loading. Please wait a moment and try again.'
+      );
+      return;
+    }
 
     setStatus('loading');
     setErrorMsg('');
@@ -58,7 +78,16 @@ export function PlaybookDownloadForm({
         }),
       });
 
-      const data = await res.json();
+      const rawText = await res.text();
+      let data: { error?: string; downloadUrl?: string } = {};
+      if (rawText) {
+        try {
+          data = JSON.parse(rawText);
+        } catch {
+          data = {};
+        }
+      }
+
       if (res.ok) {
         setStatus('success');
         if (data.downloadUrl) {
@@ -71,14 +100,16 @@ export function PlaybookDownloadForm({
       } else {
         setStatus('error');
         setErrorMsg(data.error || 'Something went wrong. Please try again.');
+        setTurnstileResetKey((prev) => prev + 1);
       }
     } catch {
       setStatus('error');
       setErrorMsg('Something went wrong. Please try again.');
+      setTurnstileResetKey((prev) => prev + 1);
     }
   }
 
-  if (status === 'success') {
+  if (status === 'success' || downloadedFromQuery) {
     return (
       <div className="pb-form-success">
         <p className="pb-form-success-title">✓ Check your inbox</p>
@@ -137,7 +168,16 @@ export function PlaybookDownloadForm({
         aria-label="Your company (optional)"
       />
 
-      <TurnstileWidget onVerify={(token) => setTurnstileToken(token)} size="invisible" />
+      <TurnstileWidget
+        onVerify={(token) => {
+          setTurnstileToken(token);
+          if (token) setTurnstileError('');
+        }}
+        onError={(err) => setTurnstileError(err)}
+        theme="light"
+        size="invisible"
+        resetKey={turnstileResetKey}
+      />
 
       <button type="submit" disabled={status === 'loading'}>
         {status === 'loading' ? 'Sending playbook...' : 'Send me the playbook'}

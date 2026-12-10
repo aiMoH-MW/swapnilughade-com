@@ -12,6 +12,8 @@ export function NewsletterForm({ source = 'website', buttonLabel = 'Subscribe to
   const [email, setEmail] = useState('');
   const [honeypot, setHoneypot] = useState('');
   const [turnstileToken, setTurnstileToken] = useState('');
+  const [turnstileError, setTurnstileError] = useState('');
+  const [turnstileResetKey, setTurnstileResetKey] = useState(0);
   const [renderedAt, setRenderedAt] = useState<number>(0);
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
   const [errorMsg, setErrorMsg] = useState('');
@@ -25,6 +27,15 @@ export function NewsletterForm({ source = 'website', buttonLabel = 'Subscribe to
     if (!email || !email.includes('@')) {
       setStatus('error');
       setErrorMsg('Please enter a valid email address.');
+      return;
+    }
+    if (!turnstileToken) {
+      setStatus('error');
+      setErrorMsg(
+        turnstileError
+          ? 'Security verification failed to load. Please refresh the page or disable script blockers, then try again.'
+          : 'Security verification is still loading. Please wait a moment and try again.'
+      );
       return;
     }
 
@@ -52,10 +63,12 @@ export function NewsletterForm({ source = 'website', buttonLabel = 'Subscribe to
       } else {
         setStatus('error');
         setErrorMsg(data.error || 'Something went wrong. Please try again.');
+        setTurnstileResetKey((prev) => prev + 1);
       }
     } catch {
       setStatus('error');
       setErrorMsg('Something went wrong. Please try again.');
+      setTurnstileResetKey((prev) => prev + 1);
     }
   }
 
@@ -124,8 +137,13 @@ export function NewsletterForm({ source = 'website', buttonLabel = 'Subscribe to
       />
 
       <TurnstileWidget
-        onVerify={(token) => setTurnstileToken(token)}
+        onVerify={(token) => {
+          setTurnstileToken(token);
+          if (token) setTurnstileError('');
+        }}
+        onError={(err) => setTurnstileError(err)}
         size="invisible"
+        resetKey={turnstileResetKey}
       />
 
       <button
