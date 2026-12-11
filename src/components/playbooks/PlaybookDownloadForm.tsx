@@ -58,6 +58,7 @@ export function PlaybookDownloadForm({
           ? 'Security verification failed to load. Please refresh the page or disable script blockers, then try again.'
           : 'Security verification is still loading. Please wait a moment and try again.'
       );
+      setTurnstileResetKey((prev) => prev + 1);
       return;
     }
 

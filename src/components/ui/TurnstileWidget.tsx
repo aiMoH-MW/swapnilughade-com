@@ -96,7 +96,17 @@ export function TurnstileWidget({
       }
     }
 
+    function handleScriptLoad() {
+      if (attachedScript) {
+        attachedScript.dataset.turnstileStatus = 'loaded';
+      }
+      initTurnstile();
+    }
+
     function handleScriptError() {
+      if (attachedScript) {
+        attachedScript.dataset.turnstileStatus = 'error';
+      }
       if (isMounted) {
         onErrorRef.current?.('Failed to load security verification script.');
       }
@@ -106,27 +116,36 @@ export function TurnstileWidget({
       initTurnstile();
     } else {
       const existingScript = document.getElementById('cloudflare-turnstile-script') as HTMLScriptElement | null;
-      if (!existingScript) {
+      if (existingScript && existingScript.dataset.turnstileStatus === 'error') {
+        existingScript.remove();
+      }
+
+      const activeScript = document.getElementById('cloudflare-turnstile-script') as HTMLScriptElement | null;
+      if (!activeScript) {
         const script = document.createElement('script');
         script.id = 'cloudflare-turnstile-script';
         script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
         script.async = true;
         script.defer = true;
-        script.addEventListener('load', initTurnstile);
+        script.dataset.turnstileStatus = 'loading';
+        attachedScript = script;
+        script.addEventListener('load', handleScriptLoad);
         script.addEventListener('error', handleScriptError);
         document.head.appendChild(script);
-        attachedScript = script;
       } else {
-        existingScript.addEventListener('load', initTurnstile);
-        existingScript.addEventListener('error', handleScriptError);
-        attachedScript = existingScript;
+        attachedScript = activeScript;
+        activeScript.addEventListener('load', handleScriptLoad);
+        activeScript.addEventListener('error', handleScriptError);
+        if (window.turnstile) {
+          handleScriptLoad();
+        }
       }
     }
 
     return () => {
       isMounted = false;
       if (attachedScript) {
-        attachedScript.removeEventListener('load', initTurnstile);
+        attachedScript.removeEventListener('load', handleScriptLoad);
         attachedScript.removeEventListener('error', handleScriptError);
       }
       if (widgetIdRef.current && window.turnstile) {

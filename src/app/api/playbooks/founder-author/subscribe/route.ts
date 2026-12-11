@@ -152,6 +152,10 @@ export async function POST(req: NextRequest) {
       });
     }
 
+    if (!payload.token && typeof payload['cf-turnstile-response'] === 'string') {
+      payload.token = payload['cf-turnstile-response'];
+    }
+
     // 1. Honeypot check
     if (payload.website_url_hp && String(payload.website_url_hp).trim() !== '') {
       console.info('[Playbook] Bot caught by honeypot. Returning silent fake-success.');
